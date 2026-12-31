@@ -1,3 +1,10 @@
+[![Lean 4 Formal Verification](https://github.com/nathanfelipe/geometric-q-mhd-lean/actions/workflows/lean_action_ci.yml/badge.svg)](https://github.com/nathanfelipe/geometric-q-mhd-lean/actions/workflows/lean_action_ci.yml)
+
+Companion **Lean 4 + `mathlib4`** formalization for our research programme on differential-geometric waveframe ($Q^\pm = u \pm \alpha B$) magnetohydrodynamics:
+- **Paper I (Foundations):** [10.5281/zenodo.25823875](https://doi.org/10.5281/zenodo.25823875)
+- **Paper II (Applications):** [10.5281/zenodo.25824990](https://doi.org/10.5281/zenodo.25824990)
+- **Paper III (Lean 4 Formalization Manuscript):** [10.5281/zenodo.25827158](https://doi.org/10.5281/zenodo.25827158)
+
 # Lean 4 Formalization of Geometric Waveframe (Q) MHD
 
 This directory contains a complete, self-contained **Lean 4 + `mathlib4`** project (`leanprover/lean4:v4.15.0`) machine-checking the core theorems of **Paper I** (https://zenodo.org/records/25823875) and **Paper II** (https://zenodo.org/records/25824990) with **zero `sorry` placeholders**.
