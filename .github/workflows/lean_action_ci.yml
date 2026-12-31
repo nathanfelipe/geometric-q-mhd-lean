@@ -1,0 +1,19 @@
+name: Lean 4 Formal Verification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  lean-kernel-verify:
+    name: Lean 4 Kernel Build & Axiom Audit
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Verify GeometricQMHD with Lean 4 & mathlib4 cache
+        uses: leanprover/lean-action@v1
