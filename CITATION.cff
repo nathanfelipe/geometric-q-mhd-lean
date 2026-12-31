@@ -7,7 +7,7 @@ repository-code: "https://github.com/nathanfelipe/geometric-q-mhd-lean"
 authors:
   - family-names: "de Oliveira Lopes"
     given-names: "Felipe Nathan"
-    # orcid: "https://orcid.org/0000-0002-1290-2621"
+    orcid: "https://orcid.org/0000-0002-1290-2621"
 references:
   - type: article
     title: "Machine-Checked Formalization of Geometric Magnetohydrodynamic Waveframe (Q) Theory in Lean 4: Architecture, Feasibility Tiers, and Verified Proofs"
