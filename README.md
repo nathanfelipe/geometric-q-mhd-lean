@@ -21,7 +21,7 @@ This directory contains a complete, self-contained **Lean 4 + `mathlib4`** proje
   - Universal chiral energy equipartition $|v|^2 = |h|^2 + r^2$ and lower bound $r_A \ge 1$ (`chiral_equipartition`, `modal_alfven_ratio_ge_one`).
   - Closed-form $4\times 4$ magnetoacoustic eigenmodes, exact normalization $\mathcal{N}(c_\phi)^2$, modal Alfvén ratio, and transverse waveframe ratio $v_\perp^2/h_\perp^2 = \lambda_\phi^2$ (`magnetosonic_eigenvector_and_identities`).
   - Anomalous kink–Alfvén transition map and the **Convex-Hull Three-Wave Resonance Theorem** via `intermediate_value_Icc` (`waveframe_transition_anomalous`, `kink_speed_sq_in_continuum`, `convex_hull_three_wave_resonance`).
-  - Opposite-sign uniturbulence detuning jump $\llbracket\eta\rrbracket_\Sigma = -(\zeta^2 - 1)/(2\zeta)$ (`uniturbulence_detuning_jump`).
+  - Opposite-sign uniturbulence detuning jump $[\eta]\Sigma = -(\zeta^2 - 1)/(2\zeta)$ (`uniturbulence_detuning_jump`).
 - `GeometricQMHD/TierB_NonlinearAlgebra.lean` — **Tier B (Coordinate-Free Differential-Algebraic Proofs):**
   - `RiemannianMHDContext`: Packages the coordinate-free Leibniz, torsion-freeness, metric-compatibility, and Palais $1$-form axioms on $(M, g, \mathrm{vol})$.
   - Machine-checks the solenoidal constraint (`solenoidal_q_constraint`), mass-divergence continuity (`mass_divergence_continuity`), VMSG24 Eq. (2.14) (`waveframe_continuity_plus`), torsion-free opposite-waveframe advection (`torsion_free_waveframe_advection`), the $\ln(\rho\alpha^2) = 2\ln\lambda$ rescaling connection (`leibniz_rescaling_connection`), **exact equivalence with VMSG24 Eq. (2.26)** (`exact_equivalence_VMSG24_eq226`), and the curved-manifold Weber–Cartan $1$-form identity (`weber_cartan_identity`).
